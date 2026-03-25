@@ -1,0 +1,14 @@
+C:\Users\felip\atvPOO\bin\Debug\net10.0\atvPOO.exe
+C:\Users\felip\atvPOO\bin\Debug\net10.0\atvPOO.deps.json
+C:\Users\felip\atvPOO\bin\Debug\net10.0\atvPOO.runtimeconfig.json
+C:\Users\felip\atvPOO\bin\Debug\net10.0\atvPOO.dll
+C:\Users\felip\atvPOO\bin\Debug\net10.0\atvPOO.pdb
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.AssemblyInfoInputs.cache
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.AssemblyInfo.cs
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.csproj.CoreCompileInputs.cache
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.dll
+C:\Users\felip\atvPOO\obj\Debug\net10.0\refint\atvPOO.dll
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.pdb
+C:\Users\felip\atvPOO\obj\Debug\net10.0\atvPOO.genruntimeconfig.cache
+C:\Users\felip\atvPOO\obj\Debug\net10.0\ref\atvPOO.dll
